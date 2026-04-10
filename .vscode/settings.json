@@ -10,5 +10,6 @@
         "/opt/ros/humble/local/lib/python3.10/dist-packages",
         "build/robuboard",
         "build/dynamixel_utils",
-    ]
+    ],
+    "ROS2.distro": "jazzy"
 }
